@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #FAF9F6;
+  color: #295156;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Leaflet */
+.leaflet-container {
+  border-radius: 1rem;
+  z-index: 1;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0f7f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #89bca5;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d7d62;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-forest-700 text-white px-8 py-4 rounded-full font-semibold 
+           hover:bg-forest-600 transition-all duration-300 
+           shadow-lg hover:shadow-xl hover:-translate-y-1;
+  }
+  
+  .btn-secondary {
+    @apply bg-copper-500 text-white px-8 py-4 rounded-full font-semibold 
+           hover:bg-copper-600 transition-all duration-300 
+           shadow-lg hover:shadow-xl hover:-translate-y-1;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-forest-700 text-forest-700 px-8 py-4 rounded-full 
+           font-semibold hover:bg-forest-700 hover:text-white 
+           transition-all duration-300 bg-transparent;
+  }
+}
